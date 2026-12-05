@@ -7,6 +7,36 @@ A research archive on search and AI manipulation, presented as an interactive te
 
 > This project is defensive and educational. It separates documented tactics from theory and leaks, cites sources, and focuses on detection and defense. It is not a how-to for manipulating search results.
 
+## See it in action
+
+<p align="center">
+  <a href="https://optimizationtheory.com/blackhat-terminal/"><img src="assets/screenshots/boot-and-home.gif" alt="Black Hat SEO Terminal boot sequence and home page with the animated ASCII banner and live system feed" width="100%"></a>
+  <br><sub><b>Boot sequence and home.</b> The CRT-style shell boots, then drops you into the archive with live status feeds.</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://optimizationtheory.com/blackhat-terminal/oracle.html"><img src="assets/screenshots/black-hat-oracle.gif" alt="Black Hat Oracle analyzing a domain and generating a simulated strategy report"></a>
+      <br><sub><b>Black Hat Oracle.</b> Enter a domain and watch the simulated analysis build a strategy report.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://optimizationtheory.com/blackhat-terminal/link-juice-sim.html"><img src="assets/screenshots/link-juice-simulator.gif" alt="Link Juice Simulator showing PageRank flowing through a PBN and a SpamBrain sweep flagging nodes"></a>
+      <br><sub><b>Link Juice Simulator.</b> PageRank flows through a PBN as particles, then a footprint sweep flags the network.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://optimizationtheory.com/blackhat-terminal/spintax-machine.html"><img src="assets/screenshots/spintax-machine.gif" alt="Spintax Machine exploding a sentence into spintax, spinning 50 versions and running duplicate detectors"></a>
+      <br><sub><b>Spintax Machine.</b> Explode a sentence into spintax, pull the lever for 50 versions, then watch the detectors catch them.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://optimizationtheory.com/blackhat-terminal/"><img src="assets/screenshots/search-and-shell.gif" alt="Full-text archive search opened with the slash key, then the built-in shell running help and ls"></a>
+      <br><sub><b>Search and shell.</b> Press <kbd>/</kbd> to grep the whole archive, or <kbd>:</kbd> to open the built-in shell.</sub>
+    </td>
+  </tr>
+</table>
+
 ## What's inside
 
 - **37 pages** covering PBNs, parasite SEO, expired domain abuse, scaled content abuse, SEO poisoning, CTR and NavBoost, prompt injection and AI/GEO manipulation, the Google API leak, restricted verticals, and detection and defense
